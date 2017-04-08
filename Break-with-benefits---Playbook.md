@@ -17,7 +17,7 @@ Every workplace has them. The enthusiasts, the passionates, the willing to get i
 **Spread the word**
 Download some posters. These designed to be dispatched on notice boards, to be tacked onto the communal fridge, or even the back of the doors in the toilets. 
 
-**Start a Trend  **
+**Start a Trend**
 Nothing beats a bit of modeling for a new behaviour. So lead by example. Shop to support people seeking asylum. Make an effort every week to head down to the front of Wesley Church Melbourne, 148 Lonsdale St between 11:30am-2pm each Wednesday. And make sure that people hear about it.
 
 **Why should people care**
