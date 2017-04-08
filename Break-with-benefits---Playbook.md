@@ -21,6 +21,6 @@ Download some posters. These designed to be dispatched on notice boards, to be t
 Nothing beats a bit of modeling for a new behaviour. So lead by example. Shop to support people seeking asylum. Make an effort every week to head down to the front of Wesley Church Melbourne, 148 Lonsdale St between 11:30am-2pm each Wednesday. And make sure that people hear about it.
 
 **Why should people care**
-The Food Justice Truck is an initiative of the Asylum Seeker Resource Centre.
-The Food Justice Truck ensures access to healthy nutritious food for all people seeking asylum.
-By buying locally sourced produce from the FJT you will be subsidising a 60 percent discount for people seeking asylum who shop there too.
+* The Food Justice Truck is an initiative of the Asylum Seeker Resource Centre.
+* The Food Justice Truck ensures access to healthy nutritious food for all people seeking asylum.
+* By buying locally sourced produce from the FJT you will be subsidising a 60 percent discount for people seeking asylum who shop there too.
